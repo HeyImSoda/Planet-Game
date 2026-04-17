@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://8akyebfh8ew7"]
+
+[ext_resource type="Script" uid="uid://v6ly0lhscpx6" path="res://BuildingBase.gd" id="1_g1pqk"]
+
+[node name="BuildingBase" type="Area2D" unique_id=771767424]
+script = ExtResource("1_g1pqk")

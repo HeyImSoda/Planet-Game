@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://rkksorlayjk0"]
+
+[ext_resource type="Script" uid="uid://cqtdfwqcjgtop" path="res://projectile.gd" id="1_a85iw"]
+[ext_resource type="Texture2D" uid="uid://bicxoxmh5uwru" path="res://basic_pump_action_shotgun_sprite_by_four_cubed_dcdf42q-fullview.png" id="2_qxf0c"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qxf0c"]
+height = 54.0
+
+[node name="Projectile" type="CharacterBody2D" unique_id=222583188]
+script = ExtResource("1_a85iw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=652841444]
+scale = Vector2(0.05, 0.049)
+texture = ExtResource("2_qxf0c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=637669449]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_qxf0c")
